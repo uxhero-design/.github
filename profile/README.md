@@ -12,7 +12,7 @@ Founded by [Dmytro Nikolaienko](https://www.linkedin.com/in/dmitry-nikolaienko/)
 | In English | [Mentorship and team workshops](https://uxhero.design/en/mentorship) · [Design Systems + AI waitlist](https://uxhero.design/ds-ai-course-en) · [Blog](https://uxhero.design/en/blog) |
 | Free Figma plugins | [Claude to Figma](https://uxhero.design/plugins/claude-to-figma) · [Code Runner](https://uxhero.design/plugins/code-runner) · [VooDoo Maker](https://uxhero.design/plugins/voodoo-maker) · [DS Doctor](https://www.figma.com/community/plugin/1689280163468374065/ux-hero-design-system-doctor) |
 | Watch | YouTube [in English](https://www.youtube.com/@uxherodesign) · [in Ukrainian](https://www.youtube.com/@ux-hero), a live build every Thursday |
-| Follow | [Telegram channel](https://t.me/ux_hero) · [Telegram bot](https://t.me/uxhero_bot) |
+| Follow | [LinkedIn](https://www.linkedin.com/in/dmitry-nikolaienko/) · [Instagram](https://www.instagram.com/the_uxhero/) · [Threads](https://www.threads.com/@the_uxhero) · [TikTok](https://www.tiktok.com/@ux_hero) · [Telegram channel](https://t.me/ux_hero) · [Telegram bot](https://t.me/uxhero_bot) · [Figma Community](https://www.figma.com/@uxhero) |
 | Website | [uxhero.design](https://uxhero.design) · platform [app.uxhero.design](https://app.uxhero.design) |
 
 ---
